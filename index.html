@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Komikku Upscale GDrive (personal build)</title>
+<style>body{font:16px/1.6 system-ui,sans-serif;max-width:42rem;margin:2rem auto;padding:0 1rem;color:#222}a{color:#0b57d0}</style></head>
+<body>
+<h1>Komikku Upscale GDrive (personal build)</h1>
+<p>This is a personal, non-commercial modification of the open-source Android manga reader Komikku (a fork with AI image upscaling). It adds one feature: after a chapter has been downloaded, the resulting .cbz file can be uploaded to the user's own Google Drive.</p>
+<p>The app is built and used by one individual for private use. It is not published on any app store and is not distributed to the public. It is not affiliated with, endorsed by, or supported by the Komikku project or by Google.</p>
+<h2>How the app uses Google Drive</h2>
+<ul>
+<li>It signs in with Google OAuth and requests only the drive.file and drive.appdata scopes.</li>
+<li>It creates folders and uploads .cbz files in the signed-in user's own Google Drive, and lists, reads or deletes only the files it created itself.</li>
+<li>It cannot see any other file in the user's Drive.</li>
+</ul>
+<p>Details: <a href="privacy.html">Privacy Policy</a>.</p>
+<p>Upstream open-source project: <a href="https://github.com/komikku-app/komikku">Komikku</a> (Apache License 2.0).</p>
+</body></html>
